@@ -25,9 +25,9 @@ Fulfilment Percentage = Kept / (Kept + Missed) × 100
 
 ## Demo Video
 
-- Local file: `demo/PROMISE_AI_Product_Demo.mp4`
+- **Watch / Download (GitHub Release Asset):** [PROMISE_AI_Product_Demo.mp4](https://github.com/Ritz2028/promise-ai/releases/download/v1.0.0/PROMISE_AI_Product_Demo.mp4) (1920×1080, H.264 MP4, 2.93 MB)
+- Local path: `demo/PROMISE_AI_Product_Demo.mp4`
 - Scene-by-scene script: [`demo/VIDEO_SCRIPT.md`](demo/VIDEO_SCRIPT.md)
-- Publish as a GitHub Release asset to keep normal Git history lightweight.
 
 ## Tech Stack
 
